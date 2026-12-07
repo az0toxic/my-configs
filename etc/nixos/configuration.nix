@@ -203,7 +203,6 @@
    obs-studio
    discord
    kdePackages.kdenlive
-   nautilus
   ];
 
   fonts.packages = with pkgs; [
