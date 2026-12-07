@@ -1,0 +1,9 @@
+[opener]
+pdf_browser = [
+  { run = 'librewolf "$@"', orphan = true, desc = "Ouvrir avec LibreWolf" }
+]
+
+[open]
+prepend_rules = [
+  { mime = "application/pdf", use = "pdf_browser" }
+]
