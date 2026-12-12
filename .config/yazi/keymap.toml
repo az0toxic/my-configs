@@ -1,0 +1,4 @@
+[[mgr.prepend_keymap]]
+on = "M"
+run = "plugin mount"
+desc = "Ouvrir le gestionnaire de montage (mount.yazi)"
