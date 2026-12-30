@@ -203,6 +203,8 @@
    obs-studio
    discord
    kdePackages.kdenlive
+   pkgs.melonDS
+   localsend
   ];
 
   fonts.packages = with pkgs; [
